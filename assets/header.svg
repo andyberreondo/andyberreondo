@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#f8fafc}
+      .a{animation:f 1.2s ease-out both}.b{animation:f 1.2s .3s ease-out both}.c{animation:f 1.2s .6s ease-out both}
+      @keyframes f{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+      .dot{animation:p 2.4s ease-in-out infinite}
+      @keyframes p{0%,100%{opacity:.35}50%{opacity:1}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <g stroke="#334155" stroke-width="1">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+    <path d="M200 0V300M400 0V300M600 0V300M800 0V300M1000 0V300"/>
+  </g>
+  <circle class="dot" cx="1080" cy="80" r="6" fill="#22d3ee"/>
+  <text class="t a" x="80" y="135" font-size="64" font-weight="700">Andy Berreondo</text>
+  <text class="t b" x="80" y="185" font-size="26" fill-opacity=".8">Fundador de WIDDI · un estudio digital en Guatemala</text>
+  <text class="t c" x="80" y="235" font-size="20" style="fill:#22d3ee">agentes de IA  /  ecommerce  /  automatizaciones  /  plugins WordPress</text>
+</svg>
