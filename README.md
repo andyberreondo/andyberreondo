@@ -7,7 +7,7 @@ Implementamos, desarrollamos, mantenemos y mejoramos el ambiente digital de nego
 
 ### Lo que construyo
 
-| | |
+| Producto | Qué hace |
 |---|---|
 | **Agentes de IA en WhatsApp** | Atienden, califican y responden con el catálogo real de la tienda. Python, FastAPI, Claude API, RAG con pgvector. |
 | **Agente de ventas en Kommo** | Trabaja de noche sobre el CRM con el inventario en vivo de WooCommerce. |
