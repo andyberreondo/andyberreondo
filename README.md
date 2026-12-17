@@ -13,7 +13,19 @@ Implementamos, desarrollamos, mantenemos y mejoramos el ambiente digital de nego
 | **Agente de ventas en Kommo** | Trabaja de noche sobre el CRM con el inventario en vivo de WooCommerce. |
 | **Lealtad Wallet** | Tarjetas de lealtad en Apple Wallet y Google Wallet, con app de caja para iPhone y Android. |
 | **Plugins para WooCommerce** | Punto de venta sin señal, inventario único con marketplaces, kits, tarjeta regalo, pagos con Recurrente, instalaciones a domicilio. |
-| **Tiendas en línea** | WordPress + WooCommerce sobre Kadence, rápidas y fáciles de administrar. |
+| **Tiendas en línea** | WordPress + WooCommerce, rápidas y fáciles de administrar. |
+
+### Trabajo reciente
+
+**[Biciteca](https://bicitecagt.com)** — tienda de bicicletas en Guatemala
+
+<a href="https://bicitecagt.com"><img src="assets/biciteca-escritorio.png" alt="Portada de bicitecagt.com" width="49%"></a>
+<a href="https://bicitecagt.com/tienda/"><img src="assets/biciteca-tienda.png" alt="Catálogo de bicitecagt.com" width="49%"></a>
+
+- Rediseño completo de la tienda en WooCommerce: portada, catálogo con filtros por sección y marca, y compra directa con cuotas.
+- Inventario único: la existencia de la tienda se reparte sola a los marketplaces Max y Pacifiko, con un plugin propio.
+- Club de lealtad con tarjeta en Apple Wallet y Google Wallet.
+- El equipo de Biciteca cambia el diseño de la tienda conversando con su asistente de IA, con vista previa antes de publicar.
 
 ### Con qué trabajo
 
