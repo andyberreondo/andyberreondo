@@ -47,5 +47,7 @@ Implementamos, desarrollamos, mantenemos y mejoramos el ambiente digital de nego
 ### Hablemos
 
 <a href="https://widdigital.com"><img src="https://img.shields.io/badge/widdigital.com-22d3ee?style=for-the-badge&logoColor=0f172a" alt="widdigital.com"></a>
+<a href="https://www.linkedin.com/in/andyberreondo/"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Andy"></a>
+<a href="https://www.linkedin.com/company/widdi/"><img src="https://img.shields.io/badge/WIDDI_en_LinkedIn-1e293b?style=for-the-badge&logo=linkedin&logoColor=white" alt="WIDDI en LinkedIn"></a>
 
 Casi todo mi trabajo es para clientes y vive en repos privados. Si querés ver algo en concreto, escribime.
